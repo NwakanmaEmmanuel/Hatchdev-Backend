@@ -1,7 +1,7 @@
 import { Sequelize } from "sequelize";
 
-export const sequelize = new Sequelize("hatchdev-4", "postgres", "1234567890", {
+export const sequelize = new Sequelize("hatchdev-4", "postgres", "MyPostgres123", {
   host: "localhost",
   dialect: "postgres",
-  port: 5433,
+  port: 5432,
 });
